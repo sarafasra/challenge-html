@@ -1,0 +1,23 @@
+body {
+    background-color: rgb(42, 56, 165);
+}
+.container{
+   height: 100vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+
+}
+.button{
+    height: 50px;
+    width: 80px;
+    border-radius: 30px;
+    background-color: rgb(177, 181, 251);
+}
+.para{
+    width: 300px;
+    text-align: center;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: rgb(143, 151, 231);
+}

@@ -1,0 +1,21 @@
+body{
+    background-color: rgb(210, 155, 168);
+}
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    padding: 20px;
+    border-radius: 30px;
+    width: 400px;
+    background-color: rgb(125, 91, 96);
+    text-align: center;
+}
+.photo {
+    border-radius: 200px;
+    width: 130px;
+    height: 130px;
+}
